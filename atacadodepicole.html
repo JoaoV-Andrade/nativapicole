@@ -1,25 +1,46 @@
-<!DOCTYPE html>
+=<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aluguel de Carrinho de Picolé - Nativa Picolé</title>
-    
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17043597188"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+
       gtag('config', 'AW-17043597188');
     </script>
 
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          // Abre o WhatsApp em uma nova aba para não fechar o site
+          window.open(url, '_blank');
+        }
+      };
+      
+      // Dispara o evento de conversão para o Google Ads
+      gtag('event', 'conversion', {
+          'send_to': 'AW-17043597188/X0GgCOyhh-kbEITPgr8_',
+          'value': 1.0,
+          'currency': 'BRL',
+          'event_callback': callback
+      });
+      
+      return false;
+    }
+    </script>
+
 </head>
 
 <body class="lp-page-carrinho">
@@ -35,11 +56,11 @@
                     <li><a href="#como-funciona">Como Funciona</a></li>
                     <li><a href="#sabores">Sabores</a></li>
                     <li><a href="index.html">Todos os produtos</a></li>
-                    <li><a href="#" onclick="gtag_report_conversion('https://wa.me/556133971476?text=Gostaria%20de%20saber%20mais%20sobre%20os%20picol%C3%A9s%20em%20atacado%20e%20o%20carrinho.'); return false;">Contato</a></li>
+                    <li><a href="#" onclick="return gtag_report_conversion('https://wa.me/556133971476?text=Gostaria%20de%20saber%20mais%20sobre%20os%20picol%C3%A9s%20em%20atacado%20e%20o%20carrinho.');">Contato</a></li>
                 </ul>
             </nav>
             <div class="social-links">
-                <a href="#" onclick="gtag_report_conversion('https://wa.me/556133971476?text=Gostaria%20de%20saber%20mais%20sobre%20os%20picol%C3%A9s%20em%20atacado%20e%20o%20carrinho.'); return false;">
+                <a href="#" onclick="return gtag_report_conversion('https://wa.me/556133971476?text=Gostaria%20de%20saber%20mais%20sobre%20os%20picol%C3%A9s%20em%20atacado%20e%20o%20carrinho.');">
                     <img src="images/icon-whatsapp.png" alt="WhatsApp" class="icon-whatsapp">
                 </a>
             </div>
@@ -59,7 +80,7 @@
                     <h1>Picolé em Atacado &<br>Aluguel de Carrinho para Eventos</h1>
                     <p>Sua festa muito mais refrescante! Na compra de 100 picolés ou mais, nós <strong>emprestamos o carrinho personalizado</strong> sem custo adicional de aluguel.<br>
                     <strong>Faça seu pedido!</strong></p>
-                    <a href="#" onclick="gtag_report_conversion('https://wa.me/556133971476?text=Gostaria%20de%20saber%20mais%20sobre%20os%20picol%C3%A9s%20em%20atacado%20e%20o%20carrinho.'); return false;" class="lp-btn-primary">Reservar meu Carrinho</a>
+                    <a href="#" onclick="return gtag_report_conversion('https://wa.me/556133971476?text=Gostaria%20de%20saber%20mais%20sobre%20os%20picol%C3%A9s%20em%20atacado%20e%20o%20carrinho.');" class="lp-btn-primary">Reservar meu Carrinho</a>
                 </div>
                 <div class="lp-hero-image">
                     <div class="lp-image-placeholder">
@@ -109,7 +130,7 @@
                     <p>Todo o sabor da Nativa sem nenhuma adição de açúcares.</p>
                 </div>
             </div>
-            <a href="#" onclick="gtag_report_conversion('https://wa.me/556133971476?text=Gostaria%20de%20saber%20mais%20sobre%20os%20picol%C3%A9s%20em%20atacado%20e%20o%20carrinho.'); return false;" class="lp-btn-outline">Ver Tabela de Preços</a>
+            <a href="#" onclick="return gtag_report_conversion('https://wa.me/556133971476?text=Gostaria%20de%20saber%20mais%20sobre%20os%20picol%C3%A9s%20em%20atacado%20e%20o%20carrinho.');" class="lp-btn-outline">Ver Tabela de Preços</a>
         </div>
     </section>
 
@@ -119,25 +140,6 @@
         </div>
     </footer>
 
-    <script>
-    function gtag_report_conversion(url) {
-      var callback = function () {
-        if (typeof(url) != 'undefined') {
-          window.open(url, '_blank');
-        }
-      };
-      if (typeof gtag === 'function') {
-        gtag('event', 'conversion', {
-            'send_to': 'AW-17043597188/VWLxCL_19Y4bEITPgr8_',
-            'event_callback': callback
-        });
-        setTimeout(callback, 1000); 
-      } else {
-        callback();
-      }
-      return false;
-    }
-    </script>
     <script src="js/script.js"></script>
 </body>
 </html>
